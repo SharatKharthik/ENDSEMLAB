@@ -1,0 +1,12 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: docker.frontend
+    # Replace `your-dockerhub-username` with your real Docker Hub username
+    image: your-dockerhub-username/hospital-frontend:latest
+    ports:
+      - "80:80"
+    restart: unless-stopped
+
+
